@@ -16,11 +16,9 @@ Experienced in data cleansing, relational databases, BI dashboards, and building
 - **[portal-warga-rt-app](https://github.com/guslas)** — Neighborhood (RT) management web app built with Next.js, TypeScript, Tailwind CSS, and Google Sheets integration for announcements, treasury records, and dues.
 - **[Web-Edu-FIrst](https://github.com/guslas)** — Company profile website repository built for PT Edu First Solusindo.
 
-*(Ganti link di atas dengan URL spesifik masing-masing repo kamu)*
-
 ---
 
 ## 📫 Connect with Me
-- LinkedIn: [linkedin.com/in/username-kamu](https://linkedin.com/in/username-kamu)
-- Email: email-kamu@domain.com
-- GitHub: [@guslaaa](https://github.com/guslaaa)
+- LinkedIn: [GuslaShidiq](https://www.linkedin.com/in/gusla-shidiq-3935a1314/)
+- Email: guslashidiqnurlawann@gmail.com
+- GitHub: [@guslas](https://github.com/guslas)
